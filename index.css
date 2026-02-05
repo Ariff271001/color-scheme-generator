@@ -1,0 +1,62 @@
+body,html{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    margin: 0;
+    padding: 0;
+    height: 100vh;
+    text-align: center;
+    box-sizing: border-box;
+    background-color: #1F2937;
+}
+
+h1{
+    color: white;
+    margin: 0 0 2em;
+}
+
+main{
+    height: 550px;
+    width: 550px;
+    padding: 0;
+    background-color: white;
+    border-radius: 5px;
+}
+
+.input-section{
+    padding: 1.5em 1em;
+    display: flex;
+    justify-content: space-between;
+}
+
+#color-input{
+    width: 61px;
+    height: 42px;
+}
+
+#dropdown{
+    width: 312px;
+    height: 42px;
+    font-size: 0.9rem;
+    padding: 0.5em;
+}
+
+#color-btn{
+    width: 123px;
+    height: 42px;
+    background-color: white;
+    border: 1px solid grey;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 0.8rem;
+}
+
+.result-section{
+    display: grid;
+    grid-template: 1fr/repeat(5,1fr);
+}
+
+.bg-size{
+    height: 414px;
+}

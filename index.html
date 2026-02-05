@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Color Scheme Generator</title>
+    <link rel="stylesheet" href="./index.css">
+</head>
+<body>
+    <h1>Color Scheme Generator</h1>
+    <main>
+        <section class="input-section">
+            <input type="color" id="color-input">
+            <select name="scheme" id="dropdown">
+                <option value="monochrome">Monochrome</option>
+                <option value="monochrome-dark">Monochrome Dark</option>
+                <option value="monochrome-light">Monochrome Light</option>
+                <option value="analogic">Analogic</option>
+                <option value="complement">Complement</option>
+                <option value="analogic-complement">Analogic Complement</option>
+                <option value="triad">Triad</option>
+                <option value="quad">Quad</option>
+            </select>
+            <button id="color-btn">Get color scheme</button>
+        </section>
+        <section class="result-section">
+            <div id="scheme-1">
+                <div id="scheme-1-bg" class="bg-size"></div>
+                <p id="scheme-1-txt"></p>
+            </div>
+            <div id="scheme-2">
+                <div id="scheme-2-bg" class="bg-size"></div>
+                <p id="scheme-2-txt"></p>
+            </div>
+            <div id="scheme-3">
+                <div id="scheme-3-bg" class="bg-size"></div>
+                <p id="scheme-3-txt"></p>
+            </div>
+            <div id="scheme-4">
+                <div id="scheme-4-bg" class="bg-size"></div>
+                <p id="scheme-4-txt"></p>
+            </div>
+            <div id="scheme-5">
+                <div id="scheme-5-bg" class="bg-size"></div>
+                <p id="scheme-5-txt"></p>
+            </div>
+        </section>
+    </main>
+    <script src="./index.js"></script>
+</body>
+</html>
